@@ -29,9 +29,7 @@
 }
 
 .home .text-home p {
-    /* font-size: var(--fonte-normal); */
     font-size: clamp(2rem, 3vw, 3rem);
-    ;
     text-align: start;
     margin-bottom: -10px;
 }
@@ -64,8 +62,7 @@
 }
 
 .home .text-home h2 {
-    font-size: clamp(2rem, 7vw, 8rem);
-    /* font-size: 8rem; */
+    font-size: clamp(3rem, 7vw, 8rem);
     letter-spacing: 1px;
     text-align: start;
     margin-bottom: -20px;
