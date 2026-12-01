@@ -241,6 +241,7 @@
     padding-left: 22%;
     height: 100%;
     width: 100%;
+    /* font-size: clamp(1rem, 5vw, 3rem); */
     font-size: 2rem;
     opacity: 0;
     transition: 0.3s ease;
@@ -346,7 +347,11 @@
 }
 
 @media (max-width: 1060px) {
-    html, body { overflow-x: hidden; }
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
 
     .about-me .img-about-me {
         max-width: 60%;
@@ -466,9 +471,17 @@
         font-size: 22px;
     }
 
+
+
     .projects .container-projetos .project h3 {
         font-size: 1.6rem;
         padding: 10px 0 10px 15px;
+    }
+
+    .projects .project .info-project {
+        padding: 10px;
+        padding-left: 20px;
+
     }
 
     .projects .info-project p,
